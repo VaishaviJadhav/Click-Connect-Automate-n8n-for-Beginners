@@ -79,7 +79,7 @@ n8n
 
 This starts a local server.
 
-<img width="1920" height="1011" alt="image" src="https://github.com/user-attachments/assets/fadd471b-36b7-468e-9f87-359de1542360" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fadd471b-36b7-468e-9f87-359de1542360" />
 
 ## Key Nodes of n8n
 
@@ -149,7 +149,7 @@ Step 2: “Search for Schedule trigger”
     <img width="512" height="447" alt="image" src="https://github.com/user-attachments/assets/da36ee46-f292-42a9-bc5d-a437a006dd0b" />
 Select the following configurations:
 
-<img width="1024" height="545" alt="image" src="https://github.com/user-attachments/assets/bf1ae5bb-08a2-4aec-843d-328bf4b0eadc" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bf1ae5bb-08a2-4aec-843d-328bf4b0eadc" />
 Step 3: Click ‘+’ and search ‘HTTP Request’, and select the following configurations
 
 Method: Get
@@ -158,11 +158,11 @@ URL: https://zenquotes.io/api/random
 and click on “Execute step.”
 
 
-<img width="1920" height="1006" alt="image" src="https://github.com/user-attachments/assets/a37eed2c-e3df-4e63-a052-d7e944e8f3b0" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/a37eed2c-e3df-4e63-a052-d7e944e8f3b0" />
 
 Step 4: Add a Gmail node (Send a message) → Select Credentails → Create new Credentials
 
-<img width="1920" height="999" alt="image" src="https://github.com/user-attachments/assets/9b1ae307-f7cd-4f74-954a-95924845882f" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/9b1ae307-f7cd-4f74-954a-95924845882f" />
 
 Step 5: Go to Google Cloud Console website 
 
@@ -172,41 +172,41 @@ Step 7: Select on the top left side , and click on “Create new Project”. And
 
 Step 8: Search for “Gmail API” and enable it.
 
-<img width="1920" height="981" alt="image" src="https://github.com/user-attachments/assets/00ccc45a-254b-40fe-9577-c823836be7cd" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/00ccc45a-254b-40fe-9577-c823836be7cd" />
 
 Step 9: Go to OAuth consent screen and click on “Get Started”
 
-<img width="1418" height="704" alt="image" src="https://github.com/user-attachments/assets/7e8aacb4-310f-45df-af2d-faa2bc52d773" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/7e8aacb4-310f-45df-af2d-faa2bc52d773" />
 
 Step 10: Fill in the ‘App Info’, Audience= External
 
-<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/0635382e-49fd-4fa1-8b72-5bacfb6a23c5" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/0635382e-49fd-4fa1-8b72-5bacfb6a23c5" />
 
 Step 11:  Click on “Create OAuth client”. Set Application Type= Web Application
 
 
-<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/2637b56a-2445-4574-a945-52f3b7b5c70c" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/2637b56a-2445-4574-a945-52f3b7b5c70c" />
 
 Step 12: Add “Authorized redirect URIs”. Copy the URL from n8n and paste here and select create.
 
-<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/0ddbfb5c-f863-4704-ac1e-920de096a397" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/0ddbfb5c-f863-4704-ac1e-920de096a397" />
 
 Step 13: Copy the Client ID and paste on n8n
 
-<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/4f6e00e6-33ba-4127-98a8-24785aea8df2" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/4f6e00e6-33ba-4127-98a8-24785aea8df2" />
 
 Step 14: Go to Data Acess Page → Add or remove scopes → Add all Gmail-related permissions→ Update → Save
 
 
-<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/2db435f4-ca47-4c79-b0af-5844a7f872c1" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/2db435f4-ca47-4c79-b0af-5844a7f872c1" />
 
 Step 15: Go to Audience Tab → Scroll → Add Users → Enter email → Save
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7192e08c-be56-49d2-926a-9ff7a5a64b54" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/7192e08c-be56-49d2-926a-9ff7a5a64b54" />
 
 Step 16: Go back to Clients Tab → Scroll → Copy the Secret key and paste it in n8n. And Signin with google
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fd438cd9-bd88-4b1b-aaaf-d5e0524fafb6" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/fd438cd9-bd88-4b1b-aaaf-d5e0524fafb6" />
 
 Step 17: Set the configuration as follows:
       To: Your email
@@ -304,14 +304,14 @@ Step 3: Add a Google Slides node (Create a Presentation) on n8n with your chosen
 Step 4: Select any Wikipedia Article and copy the exact name from the header
 
 
-<img width="1902" height="670" alt="image" src="https://github.com/user-attachments/assets/5bb74c7c-9665-4e36-b2f6-bf7e143f0946" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/5bb74c7c-9665-4e36-b2f6-bf7e143f0946" />
 
 Step 5: Add a HTTP Request node with these configurations:
 Method : GET
 URL : [https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=true&format=json&titles=](https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=true&format=json&titles=Artificial_intelligence)article_name 
 you will get this output :
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a07780ad-044b-49c0-b1ec-c9ef668c0bb4" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/a07780ad-044b-49c0-b1ec-c9ef668c0bb4" />
 
 Step 6: Add a Code node (JavaScript) and paste the following code. The purpose is to extract only the content from the previous node :
 
@@ -341,15 +341,15 @@ Now we have to add the Gemini model node for summarizing the content, for which 
 
 Step 7: Go to aistudio.google.com
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2a3f146-f769-4e72-9a49-0c529e3a70b3" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/b2a3f146-f769-4e72-9a49-0c529e3a70b3" />
 
 Step 8: Go to the Get API key tab and generate an API key.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/024c67b8-aadb-4a30-b54c-488160115a5d" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/024c67b8-aadb-4a30-b54c-488160115a5d" />
 
 Step 9: Add that API key to the Gemini Node (Message a Model) Credentials
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/df72d214-b7dc-43c7-b2c3-03d94aae0a3f" />
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/df72d214-b7dc-43c7-b2c3-03d94aae0a3f" />
 
 Step 10: Select the model= gemini-2.5-flash
 and paste this in the prompt section:
